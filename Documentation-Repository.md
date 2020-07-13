@@ -18,3 +18,6 @@ The phase plan needed to be revised as setting up a portal with basic functional
 * No strict constraints are applied to how data is accessed
 
 ## Use-Case
+
+## Architectural Prototype
+The [system](https://github.com/hetpatel14/YQGDataPortal) developed in this phase is used to describe the partial system, which is only to display data graphically. 
