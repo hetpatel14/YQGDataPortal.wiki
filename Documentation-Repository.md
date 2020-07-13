@@ -7,6 +7,7 @@ The phase plan needed to be revised as setting up a portal with basic functional
 * Data visualization tool: Swing(Java)
 
 ## Scope 
+This document provides an overview of an open source data portal. YQG Data Portal is being developed by Windsor students to support visuals for datasets and dynamic access of data. 
 
 ## Architectural Representation 
 
