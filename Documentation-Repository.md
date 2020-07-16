@@ -1,16 +1,16 @@
 # Iteration I
-This document provides an overview of the system, using a number of different architecutural views to depict aspects of the system from descriptive information to diagrams. It is intended to convey important decisions which have been made in the analysis and design process. At the start of this elaboration phase, an [Inception Report](https://github.com/hetpatel14/YQGDataPortal/blob/master/Project%20Phase%20I.pdf) has been completed to understand the key requirements. The result of the first iteration was set up basic visualization for a dataset, which has been modified.
+This document provides an overview of the system, using a number of different architectural views to depict aspects of the system from descriptive information to diagrams. It is intended to convey important decisions that have been made in the analysis and design process. At the start of this elaboration phase, an [Inception Report](https://github.com/hetpatel14/YQGDataPortal/blob/master/Project%20Phase%20I.pdf) has been completed to understand the key requirements. The result of the first iteration was to set up basic visualization for a dataset, which has been modified.
 
 ## Scope 
-This document provides an overview of an open source data portal. YQGDataPortal is being developed by Windsor students to support visuals for datasets and dynamic access of data.
+This document provides an overview of an open-source data portal. YQGDataPortal is being developed by Windsor students to support visuals for datasets and dynamic access of data.
 
 ## Modified Phase Plan
-The phase plan needed to be revised as setting up a portal with basic functionalities and adding visualization for every dataset needs to be broken down into multiple iterations. Upon realizing that the first iteration is subsets of the complete requirements, plan was revised to focus on visualizing a given dataset and have it updated. The following needs to be accomplished in the two-week frame:
+The phase plan needed to be revised as setting up a portal with basic functionalities and adding visualization for every dataset needs to be broken down into multiple iterations. Upon realizing that the first iteration is subsets of the complete requirements, the plan was revised to focus on visualizing a given dataset and have it updated. The following needs to be accomplished in the two-week frame:
 * Back-end: Java
 * Data visualization tool: Swing(Java) 
 
 ## Architectural Representation 
-This document presents the architecture as a series of views: class diagram, design model, data model, interaction diagrams (sequence, communication)
+This document presents the architecture as a [series of views](https://github.com/patel23l/YQGDataPortal/blob/master/README.md): class diagram, design model, use case diagram, data model, sequence diagram
 
 ## Goals and Constraints
 * Implement a basic, key scenario of the visualization option: having a dataset and visualizing it in 1-2 forms
