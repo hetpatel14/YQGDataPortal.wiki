@@ -10,7 +10,7 @@ The phase plan needed to be revised as setting up a portal with basic functional
 * Data visualization tool: Swing(Java) 
 
 ## Architectural Representation 
-This document presents the architecture as a series of views: domain model, design model, data model, interaction diagrams (sequence, communication)
+This document presents the architecture as a series of views: class diagram, design model, data model, interaction diagrams (sequence, communication)
 
 ## Goals and Constraints
 * Implement a basic, key scenario of the visualization option: having a dataset and visualizing it in 1-2 forms
@@ -19,6 +19,7 @@ This document presents the architecture as a series of views: domain model, desi
 * No strict constraints are applied to how data is accessed
 
 ## Use-Case
+![](Diagrams/Class%20Diagram.png)
 
 ## Architectural Prototype
 The [system](https://github.com/hetpatel14/YQGDataPortal) developed in this phase is used to describe the partial system, which is only to display data graphically. 
