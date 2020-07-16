@@ -5,7 +5,9 @@ This document provides an overview of the system, using a number of different ar
 This document provides an overview of an open-source data portal. YQGDataPortal is being developed by Windsor students to support visuals for datasets and dynamic access of data.
 
 ## Modified Phase Plan
-The phase plan needed to be revised as setting up a portal with basic functionalities and adding visualization for every dataset needs to be broken down into multiple iterations. Upon realizing that the first iteration is subsets of the complete requirements, the plan was revised to focus on visualizing a given dataset and have it updated. The following needs to be accomplished in the two-week frame:
+The phase plan needed to be revised as setting up a portal with basic functionalities and adding visualization for every dataset needs to be broken down into multiple iterations. Upon realizing that the first iteration is subsets of the complete requirements, the plan was revised to focus on visualizing a given dataset and have it updated. In addition, 2-3 days were spent learning GitHub, which was a setback as factoring time for training was accounted for. By the end, the team discovered that almost all tools can be done on GitHub. For testing strategy, [JUnit](https://junit.org/junit5/) was used.
+
+The following needs to be accomplished in the two-week frame:
 * Back-end: Java
 * Data visualization tool: Swing(Java) 
 
