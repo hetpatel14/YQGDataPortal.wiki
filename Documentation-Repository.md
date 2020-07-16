@@ -5,7 +5,7 @@ This document provides an overview of the system, using a number of different ar
 This document provides an overview of an open-source data portal. YQGDataPortal is being developed by Windsor students to support visuals for datasets and dynamic access of data.
 
 ## Modified Phase Plan
-Elaboration phase needed to be revised as setting up a portal with basic functionalities and adding visualization for every dataset needs to be broken down into multiple iterations. Upon realizing that the first iteration is subsets of the complete requirements, the plan was revised to focus on visualizing a given dataset and have it updated. In addition, 2-3 days were spent learning GitHub, which was a setback as factoring time for training was accounted in phase I. By the end, the team discovered that almost all tools can be done on GitHub. For testing strategy, [JUnit](https://junit.org/junit5/) was used. 
+Elaboration phase needed to be revised as setting up a portal with basic functionalities and adding visualization for every dataset needed to be broken down into multiple iterations. Upon realizing that the first iteration is subsets of the complete requirements, the plan was revised to focus on visualizing a given dataset and have it updated. In addition, 2-3 days were spent learning GitHub, which was a setback as factoring time for training was accounted in phase I. By the end, the team discovered that almost all tools can be done on GitHub. For testing strategy, [JUnit](https://junit.org/junit5/) was used. 
 
 The following needs to be accomplished in the two-week frame:
 * Back-end: Java
@@ -32,7 +32,14 @@ This document presents the architecture as a [series of views](https://github.co
 The [system](https://github.com/hetpatel14/YQGDataPortal) developed in this phase is used to describe the partial system, which is only to display data graphically. 
 
 ## Planning the Next Iteration
-For the next phase plan, the team intends to 
+The plan for elaboration iteration two is to work further with the current code. Currently, the system takes in a sample input file, reads its data, and displays a graph for it. Due to the modification in the first plan, visualization was not entirely done. There will be an option for the user to choose from a bar or dot graph. Along with that, the program will be able to read from a .csv file. Lastly, another goal, carried from this phase, will be to update visuals as data is updated. 
+
 ### Risk
+* It can be easier to implement bar graph in another language hence, make it challenging and time-consuming to transform the current code
+* The code needs to be dynamic on a site where visuals are automatically created
+
 ### Coverage
+* In this phase, there was a strong attempt made to display a dot graph hence showing that, a bar graph is also possible 
+* Since Java is able to read a text file, with some configuration, time, and research, how to retrieve .csv file can also be understood 
 ### Criticality 
+* Having two options for a graph will be useful for users as they will be able to perceive data differently and more importantly, according to their choice
