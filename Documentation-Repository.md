@@ -9,7 +9,7 @@ Elaboration phase needed to be revised as setting up a portal with basic functio
 
 The following needs to be accomplished in the two-week frame:
 * Back-end: Java
-* Data visualization tool: Swing(Java) 
+* Data visualization tool: Swing (Java) 
 
 ## Architectural Representation 
 This document presents the architecture as a [series of views](https://github.com/patel23l/YQGDataPortal/blob/master/README.md): class diagram, design model, use case diagram, data model, sequence diagram
