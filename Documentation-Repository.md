@@ -5,7 +5,7 @@ This document provides an overview of the system, using a number of different ar
 This document provides an overview of an open-source data portal. YQGDataPortal is being developed by Windsor students to support visuals for datasets and dynamic access of data.
 
 ## Modified Phase Plan
-The phase plan needed to be revised as setting up a portal with basic functionalities and adding visualization for every dataset needs to be broken down into multiple iterations. Upon realizing that the first iteration is subsets of the complete requirements, the plan was revised to focus on visualizing a given dataset and have it updated. In addition, 2-3 days were spent learning GitHub, which was a setback as factoring time for training was accounted for. By the end, the team discovered that almost all tools can be done on GitHub. For testing strategy, [JUnit](https://junit.org/junit5/) was used.
+Elaboration phase needed to be revised as setting up a portal with basic functionalities and adding visualization for every dataset needs to be broken down into multiple iterations. Upon realizing that the first iteration is subsets of the complete requirements, the plan was revised to focus on visualizing a given dataset and have it updated. In addition, 2-3 days were spent learning GitHub, which was a setback as factoring time for training was accounted in phase I. By the end, the team discovered that almost all tools can be done on GitHub. For testing strategy, [JUnit](https://junit.org/junit5/) was used. 
 
 The following needs to be accomplished in the two-week frame:
 * Back-end: Java
@@ -21,6 +21,12 @@ This document presents the architecture as a [series of views](https://github.co
 * No strict constraints are applied to how data is accessed
 
 ## Use-Case
+* Scope: Open Data Portal
+* Primary Actor: User (Residents, Researchers)
+* Interests: To display a graph of a given dataset
+* Preconditions: User must have their desired dataset downloaded, basic knowledge of how to run Java, must have access to City of Windsor's [datasets](https://opendata.citywindsor.ca/)
+* Success Guarantee: The visual representation of the data will appear helping as users get an insight of the data set at the first sight
+* Main Success Scenario: user will download a dataset of their choice, run visualize.java, choose how they want to visualize the graph (bar, dot), the option selected will display the data accordingly
 
 ## Architectural Prototype
 The [system](https://github.com/hetpatel14/YQGDataPortal) developed in this phase is used to describe the partial system, which is only to display data graphically. 
