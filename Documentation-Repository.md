@@ -32,6 +32,7 @@ This document presents the architecture as a [series of views](https://github.co
 The [system](https://github.com/hetpatel14/YQGDataPortal) developed in this phase is used to describe the partial system, which is only to display data graphically. 
 
 ## Planning the Next Iteration
+For the next phase plan, the team intends to 
 ### Risk
 ### Coverage
 ### Criticality 
