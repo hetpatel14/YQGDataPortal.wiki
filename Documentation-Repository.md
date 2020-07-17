@@ -12,7 +12,7 @@ The following needs to be accomplished in the two-week frame:
 * Data visualization tool: Swing (Java) 
 
 ## Architectural Representation 
-This document presents the architecture as a [series of views](https://github.com/patel23l/YQGDataPortal/blob/master/README.md): class diagram, design model, use case diagram, data model, sequence diagram
+This document presents the architecture as a [series of views](https://github.com/patel23l/YQGDataPortal/blob/master/README.md): class diagram, design model, use case diagram, sequence diagram
 
 ## Goals and Constraints
 * Implement a basic, key scenario of the visualization option: having a dataset and visualizing it in 1-2 forms
